@@ -189,9 +189,9 @@ Add a `renovate.json` file to the root of your repository with the following con
 
 ## 🔗 Useful Resources  
 
-- [[Renovate Configuration Options](https://docs.renovatebot.com/configuration-options/)](https://docs.renovatebot.com/configuration-options/)  
-- [[Bitbucket Pipeline Documentation](https://support.atlassian.com/bitbucket-cloud/docs/configure-bitbucket-pipelines-yml/)](https://support.atlassian.com/bitbucket-cloud/docs/configure-bitbucket-pipelines-yml/)  
-- [[Flutter Documentation](https://flutter.dev/docs)](https://flutter.dev/docs)  
+- [Renovate Configuration Options](https://docs.renovatebot.com/configuration-options/)  
+- [Bitbucket Pipeline Documentation](https://support.atlassian.com/bitbucket-cloud/docs/configure-bitbucket-pipelines-yml/)
+- [Flutter Documentation](https://flutter.dev/docs)
 
 ---
 
