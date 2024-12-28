@@ -1,7 +1,6 @@
-# 📋 Indices
----
+# 📋 Indices  
+---  
 
-### [Renovate Configuration](https://github.com/dhruvin207/react-native-common-utils/wiki/React-Native-CI%E2%80%90CD)  
-**Automate React Native app builds and deployments across platforms.** 🌍
+### [🚀 Renovate Configuration for Flutter with Bitbucket](https://github.com/dhruvin207/flutter-common-utils/wiki/%F0%9F%93%98-Renovate-Configuration-for-Flutter-with-Bitbucket)  
+**Streamline dependency updates for Flutter projects on Bitbucket with Renovate.** 🛠️  
 
----
