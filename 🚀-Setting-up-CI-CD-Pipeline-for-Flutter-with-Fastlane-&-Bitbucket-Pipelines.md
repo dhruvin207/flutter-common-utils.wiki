@@ -1,5 +1,3 @@
-# 🚀 Setting up CI/CD Pipeline for Flutter with Fastlane & Bitbucket Pipelines
-
 Automating builds and releases is a game-changer. In this post, I’ll walk through the full CI/CD setup for a Flutter app using Bitbucket Pipelines and Fastlane. We’ll cover everything from environment setup to deployment on Google Play (internal testing) and TestFlight. Bitbucket Pipelines is an integrated CI/CD service built into Bitbucket Cloud​
 , which lets us define automated build/deploy steps in a `bitbucket-pipelines.yml` file. By combining this with Fastlane, we can achieve a smooth, end-to-end Flutter release workflow.
 
