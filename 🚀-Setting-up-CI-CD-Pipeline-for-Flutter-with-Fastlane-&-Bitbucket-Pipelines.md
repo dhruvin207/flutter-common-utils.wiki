@@ -58,7 +58,7 @@ During init, Fastlane will ask some questions about your app’s package/bundle 
 ## 🏗️ Pipeline Architecture
 
 The pipeline is structured as follows:
-
+> <img src="https://github.com/user-attachments/assets/1703777c-f315-47bd-8c75-0f9eed7345c4" width="250" /> 
 ```
 Project Root
 ├── bitbucket-pipelines.yml    # Main pipeline configuration
